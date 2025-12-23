@@ -1,0 +1,62 @@
+{
+  "mcpServers": {
+    "supabase-voipia": {
+      "command": "C:\\Program Files\\nodejs\\npx.cmd",
+      "args": [
+        "-y",
+        "@supabase/mcp-server-supabase@latest",
+        "--read-only",
+        "--project-ref=tcpecjoeelbnnvdkvgvg"
+      ],
+      "env": {
+        "SUPABASE_ACCESS_TOKEN": "sbp_6081c5258b19f624ae23dbb446781695a2aa2318"
+      }
+    },
+    "supabase-staging": {
+      "command": "C:\\Program Files\\nodejs\\npx.cmd",
+      "args": [
+        "-y",
+        "@supabase/mcp-server-supabase@latest",
+        "--project-ref=vmmohjvwtbrotygzjias"
+      ],
+      "env": {
+        "SUPABASE_ACCESS_TOKEN": "sbp_f5410bfb53bc83280b10b378ba13c6308c29b0b1"
+      }
+    },
+    "MCP_DOCKER": {
+      "command": "docker",
+      "args": [
+        "mcp",
+        "gateway",
+        "run"
+      ],
+      "env": {
+        "LOCALAPPDATA": "C:\\Users\\pc\\AppData\\Local",
+        "ProgramData": "C:\\ProgramData",
+        "ProgramFiles": "C:\\Program Files"
+      }
+    },
+    "n8n-mcp": {
+      "command": "C:\\Program Files\\nodejs\\npx.cmd",
+      "args": ["-y", "n8n-mcp"],
+      "env": {
+        "MCP_MODE": "stdio",
+        "LOG_LEVEL": "error",
+        "DISABLE_CONSOLE_OUTPUT": "true",
+        "N8N_API_URL": "https://n8n.voipia.fr",
+        "N8N_API_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJlN2M2ZDRkMC1jYmYzLTRiYjctODg2Zi1lN2FhMThiZDc4N2YiLCJpc3MiOiJuOG4iLCJhdWQiOiJwdWJsaWMtYXBpIiwiaWF0IjoxNzYwNzY4NTQ4fQ.wdxvsLfxsHVVVmsb9prr4vQkha6XCsl4K69SLQzPjcU"
+      }
+    },
+    "vercel": {
+      "command": "C:\\Program Files\\nodejs\\npx.cmd",
+      "args": ["-y", "@vercel/mcp"],
+      "env": {
+        "VERCEL_API_TOKEN": "5ZfmEoUoMvysD6Rkn2QVup7P"
+      }
+    },
+    "playwright": {
+      "command": "C:\\Program Files\\nodejs\\npx.cmd",
+      "args": ["-y", "@executeautomation/playwright-mcp-server"]
+    }
+  }
+}
